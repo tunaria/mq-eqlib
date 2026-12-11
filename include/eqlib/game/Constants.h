@@ -962,8 +962,9 @@ enum class ServerID : int {
 	Fangbreaker = 179,
 	Frostreaver = 180,
 	Lethar = 181,
+	Glyph16 = 182,
 
-	NumServers = 30,
+	NumServers = 31,
 	Invalid = -1,
 };
 

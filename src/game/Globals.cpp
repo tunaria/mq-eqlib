@@ -112,6 +112,7 @@ ServerID ServerIDArray[static_cast<int>(ServerID::NumServers)] = {
 	ServerID::Xegony,
 	ServerID::Yelinak,
 	ServerID::Zek,
+	ServerID::Glyph16,
 };
 
 const char* GetServerNameFromServerID(ServerID id)
@@ -148,6 +149,7 @@ const char* GetServerNameFromServerID(ServerID id)
 	case ServerID::Xegony: return "xegony";
 	case ServerID::Yelinak: return "yelinak";
 	case ServerID::Zek: return "zek";
+	case ServerID::Glyph16: return "glyph16";
 	}
 
 	return "unknown";
@@ -189,6 +191,7 @@ ServerID GetServerIDFromServerName(const char* serverName)
 		{ "yelinak", ServerID::Yelinak },
 		{ "zek", ServerID::Zek },
 #endif
+		{ "glyph16", ServerID::Glyph16 },
 	};
 
 	auto iter = serverMapping.find(serverName);
