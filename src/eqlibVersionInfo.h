@@ -14,4 +14,4 @@
 
 #pragma once
 
-#define EQLIB_GIT_HASH "nohash"
+#define EQLIB_GIT_HASH "239f84a"
