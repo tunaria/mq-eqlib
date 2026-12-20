@@ -14,5 +14,5 @@
 
 #pragma once
 
-#define EQLIB_GIT_HASH "nohash"
+#define EQLIB_GIT_HASH "3eafc82"
 #define EQLIB_TARGET   "Emu"
